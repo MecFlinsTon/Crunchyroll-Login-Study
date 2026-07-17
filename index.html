@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Projeto acadêmico inspirado na página de login da Crunchyroll.">
+
+    <title>Anime Login | Projeto de Estudo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="#" class="logo">
+            <span>Crunchyroll</span>
+        </a>
+    </header>
+
+    <main class="conteudo-principal">
+
+        <section class="login-container">
+
+            <div class="login-card">
+
+                <h1>Entrar</h1>
+
+                <p class="descricao">
+                    Acesse sua conta para continuar assistindo.
+                </p>
+
+                <form id="login-form">
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="senha">Senha</label>
+
+                        <div class="senha-container">
+                            <input type="password" id="senha" name="senha" placeholder="Digite sua senha"
+                                autocomplete="current-password" required>
+
+                            <button type="button" id="mostrar-senha" class="mostrar-senha"
+                                aria-label="Mostrar ou esconder senha">
+                                Mostrar
+                            </button>
+                        </div>
+                    </div>
+
+                    <a href="#" class="esqueci-senha">
+                        Esqueceu sua senha?
+                    </a>
+
+                    <button type="submit" class="botao-entrar">
+                        Entrar
+                    </button>
+
+                    <p id="mensagem" class="mensagem"></p>
+
+                </form>
+
+                <div class="divisor">
+                    <span></span>
+                    <p>OU</p>
+                    <span></span>
+                </div>
+
+                <p class="cadastro">
+                    Ainda não possui uma conta?
+                </p>
+
+                <a href="cadastro.html" class="botao-cadastrar">
+                    Criar conta
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>
+            Projeto desenvolvido exclusivamente para estudo.
+            Não possui vínculo com a Crunchyroll.
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
