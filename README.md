@@ -112,13 +112,13 @@ O projeto foi desenvolvido para funcionar em diferentes tamanhos de tela, inclui
 Clone o repositório:
 
 bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/MecFlinsTon/Crunchyroll-Login-Study.git
 
 
 Entre na pasta:
 
 bash
-cd SEU-REPOSITORIO
+cd crunchyroll-login-clone
 
 
 Abra o arquivo `index.html` no navegador.
